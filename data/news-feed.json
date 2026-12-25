@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-25T18:59:18.475970+00:00",
+  "generated_at": "2026-12-25T23:57:00-04:00",
   "notice": "Descubrimiento automático mediante Google News RSS. Es un agregador de titulares, no una fuente primaria ni una confirmación editorial; cada entrada requiere verificación. Las entradas editoriales existentes se conservan y no se sustituyen por duplicados RSS.",
   "items": [
+    {
+      "id": "ps-blog-goty-2026-gta-vi-nine-platinum-categories-20261218",
+      "title": "Grand Theft Auto VI gana nueve categorías Platinum en los premios PlayStation Blog Game of the Year 2026",
+      "description": "PlayStation confirmó que GTA VI obtuvo el premio Platinum en nueve categorías, incluidas Mejor historia, Mejor juego de PS5, dirección artística, apartado gráfico, diseño de audio, banda sonora, accesibilidad y uso de DualSense; Lucia Caminos ganó Mejor personaje nuevo y Jason Duval obtuvo Gold.",
+      "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+      "source": "PlayStation.Blog",
+      "published_at": "2026-12-18T00:00:00Z",
+      "date": "2026-12-18",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
     {
       "id": "can-jason-lucia-cheat-on-each-other-in-gta-6-insider-gaming-349a69775376",
       "title": "Can Jason & Lucia Cheat On Each Other in GTA 6? - Insider Gaming",
