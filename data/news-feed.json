@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:57:00-04:00",
+  "generated_at": "2026-12-26T08:36:04-04:00",
   "notice": "Descubrimiento automático mediante Google News RSS. Es un agregador de titulares, no una fuente primaria ni una confirmación editorial; cada entrada requiere verificación. Las entradas editoriales existentes se conservan y no se sustituyen por duplicados RSS.",
   "items": [
     {
@@ -27993,6 +27993,72 @@
       "source": "Rockstar Games / PlayStation",
       "published_at": "2026-11-09",
       "date": "2026-11-09",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "gta-vi-deluxe-album-23-bonus-tracks-rockstar-2026-11-23",
+      "title": "Rockstar publica Grand Theft Auto VI: The Album (Deluxe Edition) con 23 temas adicionales",
+      "description": "Rockstar anunció el 23 de noviembre la edición Deluxe del álbum oficial de GTA VI, disponible en plataformas de streaming y con 23 pistas adicionales de artistas como The Dare, Slayyyter, Denzel Curry, HEALTH y Power Trip.",
+      "url": "https://www.rockstargames.com/es/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition",
+      "source": "Rockstar Games",
+      "published_at": "2026-11-23",
+      "date": "2026-11-23",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "gta-vi-original-score-justice-out-now-2026-12-11",
+      "title": "Rockstar publica GTA VI: Original Score de Justice con 51 pistas",
+      "description": "El álbum de score compuesto por Justice salió el 11 de diciembre con 51 pistas, incluyendo My Only Vice con The Weeknd, The Night’s Coming con Djo y Starting from Zero con Michael McDonald; también está disponible en streaming y formatos físicos.",
+      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+      "source": "Rockstar Games",
+      "published_at": "2026-12-11",
+      "date": "2026-12-11",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "gta-vi-title-update-930-087-001-nov30-dec8-official-notes",
+      "title": "Rockstar publica correcciones de GTA VI del 30 de noviembre y 8 de diciembre",
+      "description": "Las notas oficiales de Title Update 930.087.001 documentan correcciones de bloqueos de progreso en misiones y capítulos, guardados automáticos, clima, modelos de personajes, Wanted Level, enlaces de tienda y errores gráficos. La actualización del 8 de diciembre corrigió Fully Catered, Power Play y The Cartel Heist.",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s?language=en-US",
+      "source": "Rockstar Support",
+      "published_at": "2026-12-08",
+      "date": "2026-12-08",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "gta-vi-the-game-awards-2026-eight-wins-goty-2026-12-10",
+      "title": "GTA VI gana Juego del Año y ocho premios en The Game Awards 2026",
+      "description": "Grand Theft Auto VI obtuvo el premio Game of the Year y sumó ocho galardones en la ceremonia del 10 de diciembre de 2026, incluidos dirección, narrativa y música, según el recuento de Reuters y medios especializados.",
+      "url": "https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/",
+      "source": "Reuters",
+      "published_at": "2026-12-11",
+      "date": "2026-12-11",
+      "kind": "reported",
+      "status": "Reportado"
+    },
+    {
+      "id": "gta-vi-acep-urges-removal-hospital-violence-2026-12-15",
+      "title": "ACEP pide a Rockstar retirar escenarios de violencia contra personal sanitario en GTA VI",
+      "description": "El American College of Emergency Physicians envió el 15 de diciembre una carta a Sam Houser solicitando retirar misiones que promuevan violencia en hospitales y convertir esos espacios en zonas protegidas. La petición está confirmada por ACEP; no consta una respuesta pública de Rockstar.",
+      "url": "https://www.acep.org/news/acep-newsroom-articles/12-15-26-acep-urges-removal-of-hospital-violence-from-grand-theft-auto-vi2",
+      "source": "American College of Emergency Physicians",
+      "published_at": "2026-12-15",
+      "date": "2026-12-15",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "gta-vi-travis-scott-burn-this-shit-down-video-manni-perez-2026-12-23",
+      "title": "Travis Scott estrena el videoclip de Burn This Shit Down con Manni L. Perez",
+      "description": "El videoclip oficial publicado el 23 de diciembre en el canal de Travis Scott presenta a Manni L. Perez, actriz de Lucia Caminos, en una pieza inspirada en GTA VI y vinculada a la canción de GTAVI: The Album.",
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+      "source": "Travis Scott (canal oficial de YouTube)",
+      "published_at": "2026-12-23",
+      "date": "2026-12-23",
       "kind": "confirmed",
       "status": "Confirmado"
     }
