@@ -28551,6 +28551,17 @@
       "date": "2026-11-09",
       "kind": "confirmed",
       "status": "Confirmado"
+    },
+    {
+      "id": "sixm-take-two-trademark-application-2026-12-23-primary-record",
+      "title": "Take-Two presenta la marca SIXM en EE. UU.; la solicitud no confirma GTA VI Online",
+      "description": "El registro oficial USPTO identifica a Take-Two Interactive Software, Inc. como solicitante de SIXM (serial 50286541), presentada el 23 de diciembre de 2026 y pendiente de asignación a examinador. La solicitud cubre software para juegos multijugador, modificación, alojamiento de servidores y marketplace, pero no menciona GTA VI, Rockstar ni FiveM. La relación con un futuro modo online sigue sin confirmarse.",
+      "url": "https://tsdr.uspto.gov/statusview/sn50286541",
+      "source": "USPTO TSDR (registro primario); contraste: VICE, 25-12-2026",
+      "published_at": "2026-12-23",
+      "date": "2026-12-23",
+      "kind": "confirmed",
+      "status": "Confirmado"
     }
   ],
   "diagnostics": {
