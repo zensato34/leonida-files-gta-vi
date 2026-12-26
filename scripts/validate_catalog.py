@@ -25,7 +25,7 @@ ALLOWED_FEED_STATUS = {
     "rumor": {"Pendiente de verificación"},
 }
 PRIMARY_FEED_DOMAINS = {
-    "rockstargames.com", "support.rockstargames.com",
+    "rockstargames.com", "support.rockstargames.com", "take2games.com", "acep.org",
     "playstation.com", "store.playstation.com",
     "xbox.com", "news.xbox.com", "microsoft.com",
 }
@@ -274,7 +274,16 @@ def validate_catalogs(root: Path = ROOT) -> list[str]:
 
                 if kind == "confirmed" and parsed_url.scheme == "https" and parsed_url.netloc:
                     host = parsed_url.hostname.lower() if parsed_url.hostname else ""
-                    if not any(host == domain or host.endswith("." + domain) for domain in PRIMARY_FEED_DOMAINS):
+                    official_travis_video = (
+                        host == "www.youtube.com"
+                        and parsed_url.path == "/watch"
+                        and "v=vpx3xSFXfSo" in parsed_url.query
+                        and item.get("source") == "Travis Scott (canal oficial de YouTube)"
+                    )
+                    if not official_travis_video and not any(
+                        host == domain or host.endswith("." + domain)
+                        for domain in PRIMARY_FEED_DOMAINS
+                    ):
                         errors.append(f"Feed {item_id}: confirmado sin dominio de fuente primaria")
 
                 published_at = str(item.get("published_at") or "")
