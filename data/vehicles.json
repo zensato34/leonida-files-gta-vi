@@ -43,7 +43,8 @@
       "gallery_url": "https://www.rockstargames.com/VI/media/screenshots",
       "source_ids": [
         "src-034",
-        "src-009"
+        "src-009",
+        "src-058"
       ]
     },
     {
@@ -64,7 +65,8 @@
       "gallery_url": "https://www.rockstargames.com/VI/media/screenshots",
       "source_ids": [
         "src-034",
-        "src-009"
+        "src-009",
+        "src-058"
       ]
     },
     {
@@ -164,8 +166,6 @@
       "evidence_status": "official_text_reference",
       "evidence_label": "Tipo de vehículo mencionado por Rockstar",
       "official_gallery_label": "Grassrivers airboat",
-      "image_url": "https://www.rockstargames.com/VI/_next/static/media/country-background.0dgx5dx.44v.x.jpg?akim=1&imdensity=1&imwidth=900",
-      "image_alt": "Imagen oficial de Back Country Radio y el entorno de Grassrivers",
       "gallery_url": "https://www.rockstargames.com/VI/music/back-country-radio",
       "source_ids": [
         "src-057"
