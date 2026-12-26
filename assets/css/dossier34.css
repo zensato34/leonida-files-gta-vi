@@ -299,3 +299,26 @@ body{background:radial-gradient(ellipse at 82% 2%,#16343a88 0,transparent 35%),r
 @media(max-width:820px){.official-map-layout{grid-template-columns:1fr}.official-map-image{border-right:0;border-bottom:1px solid #ffffff14}.official-map-image img{max-height:780px;width:min(100%,620px)}.official-map-notes{padding:17px}}
 @media(max-width:520px){.official-map-heading{align-items:flex-start;flex-direction:column}.official-map-image{padding:9px}.official-map-image>span{right:16px;bottom:17px;font-size:.54rem}.county-grid{grid-template-columns:1fr}.county-grid span:last-child{grid-column:auto}.map-fact-grid{grid-template-columns:1fr}.launch-status-head{align-items:flex-start;flex-direction:column}.launch-status-links{flex-direction:column}.launch-status-links .btn{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){.official-map-image img{transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Dossier 34 · seasonal visual layer */
+.seasonal-snow{position:fixed;inset:0;width:100%;height:100%;z-index:19;pointer-events:none;opacity:.72}
+.seasonal-ribbon{display:flex;align-items:center;justify-content:center;gap:14px;position:absolute;z-index:2;top:0;left:0;right:0;padding:9px 12px;background:linear-gradient(90deg,#102b20e8,#4b1822e8,#102b20e8);border-bottom:1px solid #d7b76b77;color:#f4dfaa;font-size:.66rem;font-weight:900;letter-spacing:.2em;text-align:center;text-shadow:0 1px 10px #000}
+.seasonal-ribbon-icon{color:#d9bd78;font-size:.85rem}
+.seasonal-hero:before{filter:saturate(.76) brightness(.78)}
+.seasonal-hero .hero-inner{padding-top:118px}
+.seasonal-hero h1 span{-webkit-text-stroke-color:#d7b76b;text-shadow:0 0 34px #d7b76b28}
+.seasonal-hero .kicker i{background:#d7b76b;box-shadow:0 0 12px #d7b76b}
+.seasonal-hero .btn.primary{background:linear-gradient(120deg,#d8bd78,#a77c37);color:#17130b}
+.seasonal-hero .section-no,.seasonal-hero .creditline strong{color:#e4c982}
+body[data-season="christmas"]{--aqua:#d7bd78;--pink:#a33d4b;--yellow:#e3c77e;--green:#6da47c;--line:#35443b;background:radial-gradient(ellipse at 85% -10%,#1e382b 0,transparent 35%),radial-gradient(ellipse at -5% 25%,#3a1d27 0,transparent 30%),#0b100e}
+body[data-season="christmas"] .topbar{background:#0b120feF;border-bottom-color:#9e794c55}
+body[data-season="christmas"] .brand-mark{background:linear-gradient(145deg,#9b3444,#d7bd78 52%,#28583c);color:#fff}
+body[data-season="christmas"] .card,body[data-season="christmas"] .news,body[data-season="christmas"] .edition{border-color:#59604a}
+body[data-season="new-year"]{--aqua:#d7bd78;--pink:#788fb9;--yellow:#e8d69b;--green:#8db5a0}
+body[data-season="spring"]{--aqua:#8ac9a2;--pink:#d28a9b;--yellow:#e4cb7b;--green:#8ac9a2}
+body[data-season="summer"]{--aqua:#58d5d0;--pink:#ff8c75;--yellow:#f2c66d;--green:#a4ce86}
+body[data-season="autumn"]{--aqua:#d7a36b;--pink:#b76a54;--yellow:#e2c17a;--green:#a6a06b}
+.seasonal-live{position:fixed;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media(max-width:620px){.seasonal-ribbon{font-size:.55rem;letter-spacing:.12em;gap:8px;padding:8px}.seasonal-hero .hero-inner{padding-top:112px}.seasonal-snow{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.seasonal-snow{display:none!important}}
