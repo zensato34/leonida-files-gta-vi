@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "dataset": "vehicles",
-  "reviewed_at": "2026-11-18",
-  "description": "Siete registros destacados nombrados o ilustrados oficialmente en los beneficios de edición de GTA VI. No es un catálogo completo del parque vehicular del juego; no se inventan modelos, precios ni estadísticas.",
+  "reviewed_at": "2026-12-26",
+  "description": "Registro de vehículos y transportes nombrados o mencionados explícitamente en fuentes oficiales. Incluye fichas de modelos con nombre y tipos genéricos cuando Rockstar confirma su existencia sin identificar marca o modelo. No representa un inventario completo de todos los vehículos del juego; las apariciones sin identificación se mantienen separadas.",
   "items": [
     {
       "id": "veh-grotti-cheetah-95",
@@ -149,6 +149,26 @@
       "source_ids": [
         "src-035",
         "src-034"
+      ]
+    },
+    {
+      "id": "veh-grassrivers-airboat",
+      "name": "Airboat de Grassrivers (modelo sin nombre)",
+      "manufacturer": null,
+      "year": null,
+      "category": "watercraft",
+      "category_label": "Embarcación de pantano",
+      "description": "Rockstar menciona expresamente el airboat de Grassrivers al describir a Mud Dog Mike, colaborador de Back Country Radio. La marca, el modelo y las estadísticas del vehículo no están identificados; esta ficha registra únicamente el tipo de transporte confirmado.",
+      "edition_context": "Vehículo mencionado en el perfil oficial de Back Country Radio",
+      "edition_key": "standard",
+      "evidence_status": "official_text_reference",
+      "evidence_label": "Tipo de vehículo mencionado por Rockstar",
+      "official_gallery_label": "Grassrivers airboat",
+      "image_url": "https://www.rockstargames.com/VI/_next/static/media/country-background.0dgx5dx.44v.x.jpg?akim=1&imdensity=1&imwidth=900",
+      "image_alt": "Imagen oficial de Back Country Radio y el entorno de Grassrivers",
+      "gallery_url": "https://www.rockstargames.com/VI/music/back-country-radio",
+      "source_ids": [
+        "src-057"
       ]
     }
   ]
