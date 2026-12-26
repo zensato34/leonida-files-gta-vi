@@ -346,9 +346,10 @@ async function loadAutoNewsFeed(){
    const card=node('article','hangar-card vehicle-card');card.id=vehicle.id;
    card.dataset.entityType='vehicle';card.dataset.entityId=vehicle.id;
    card.dataset.vehicleCategory=vehicle.category||'other';
-   const visual=node('div','vehicle-image'),img=node('img');
-   img.loading='lazy';img.decoding='async';img.src=vehicle.image_url;img.alt=vehicle.image_alt||('Imagen oficial de '+vehicle.name);
-   visual.append(img,node('span','vehicle-index-stamp','HANGAR 34 / OFFICIAL REFERENCE'));
+   const visual=node('div','vehicle-image');
+   if(vehicle.image_url){const img=node('img');img.loading='lazy';img.decoding='async';img.src=vehicle.image_url;img.alt=vehicle.image_alt||('Imagen oficial de '+vehicle.name);visual.append(img);}
+   else{const placeholder=node('div','vehicle-image-placeholder','REFERENCIA VISUAL NO PUBLICADA');placeholder.setAttribute('role','img');placeholder.setAttribute('aria-label','Rockstar confirma este transporte, pero no publica una imagen identificable en esta ficha.');visual.append(placeholder);}
+   visual.append(node('span','vehicle-index-stamp','HANGAR 34 / OFFICIAL REFERENCE'));
    const body=node('div','vehicle-body'),meta=node('div','vehicle-meta');
    meta.append(node('span','vehicle-category',vehicle.category_label||'Transporte'));
    meta.append(node('span','vehicle-evidence',vehicle.evidence_label||'Referencia oficial'));
