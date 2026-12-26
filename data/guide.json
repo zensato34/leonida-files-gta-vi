@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "dataset": "guide",
-  "reviewed_at": "2026-11-18",
+  "reviewed_at": "2026-12-26",
   "release_date": "2026-11-19",
   "release_source_url": "https://www.rockstargames.com/VI",
   "editorial_policy": "No publicar recorridos, ubicaciones, requisitos, coleccionables ni trofeos como verificados por LEONIDA FILES sin comprobación directa en la versión final y una fuente documentada. Las guías de medios se muestran aparte, con autor y fecha; no elevan el estado editorial de una ficha propia. Distinguir confirmación oficial, observación de partida y reporte atribuido. Toda revelación argumental debe marcarse como spoiler.",
@@ -264,6 +264,18 @@
       "status_label": "Guía externa · no verificada por LEONIDA FILES",
       "published_at": "2026-11-18",
       "spoiler": false
+    },
+    {
+      "id": "external-src-059",
+      "source_id": "src-059",
+      "title": "IGN: 11 MORE Things You Didn't Know You Could Do",
+      "provider": "IGN",
+      "topic": "Secretos y hallazgos",
+      "description": "Video de IGN que presenta observaciones de gameplay, entre ellas escondites de flamencos de cocaína, interacciones con personajes y detalles en los límites del mapa. Se conserva como referencia externa para contrastar; no equivale a verificación propia ni a confirmación oficial de Rockstar.",
+      "url": "https://www.youtube.com/watch?v=PSkosCgMPTA",
+      "status": "external_report",
+      "status_label": "Hallazgos de medio externo · no verificados por LEONIDA FILES",
+      "spoiler": true
     }
   ],
   "quick_tips": [
@@ -394,5 +406,5 @@
       ]
     }
   ],
-  "external_research_note": "Las referencias de VGC y PowerPyx son publicaciones periodísticas o guías de terceros, no fuentes oficiales de Rockstar ni observaciones propias de LEONIDA FILES. No se incluyen en categories[].entries, no cuentan para el porcentaje de la guía y no se exportan como fichas verified."
+  "external_research_note": "Las referencias de VGC, PowerPyx e IGN son guías o publicaciones de terceros. Aunque Rockstar enlaza su guía estratégica de IGN en el anuncio de lanzamiento, sus mapas, ubicaciones, requisitos y hallazgos se conservan como referencias externas hasta contrastarlos con el juego. No se incluyen en categories[].entries ni cuentan para el porcentaje de la guía hasta su verificación editorial. Los spoilers permanecen identificados."
 }
