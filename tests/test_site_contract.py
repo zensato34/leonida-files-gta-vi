@@ -191,7 +191,7 @@ class SiteContractTests(unittest.TestCase):
         guide = json.loads((ROOT / "data/guide.json").read_text(encoding="utf-8"))
         sources = json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8"))["items"]
         source_by_id = {item["id"]: item for item in sources}
-        self.assertEqual(15, len(guide["external_references"]))
+        self.assertEqual(16, len(guide["external_references"]))
         self.assertEqual(7, len(guide["quick_tips"]))
         for item in guide["external_references"]:
             source = source_by_id[item["source_id"]]
