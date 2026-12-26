@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "dataset": "progress",
-  "reviewed_at": "2026-11-16",
+  "reviewed_at": "2026-12-26",
   "release_date": "2026-11-19",
-  "status": "prelaunch_catalog_incomplete",
+  "status": "live_catalog_incomplete",
   "catalog_complete": false,
   "total_requirements": null,
   "completion_percent_scope": "verified_published_checklist_only",
-  "description": "Metadatos del sistema de seguimiento. Los requisitos reales se alimentan exclusivamente de fichas verificadas del catálogo público data/guide.json.",
-  "completion_policy": "El porcentaje mostrado mide solo tareas de checklist verificadas y publicadas. No representa el porcentaje real de GTA VI ni permite declarar el 100 % del juego mientras catalog_complete sea false.",
+  "description": "GTA VI ya está disponible desde el 19/11/2026. El catálogo de seguimiento sigue incompleto; los requisitos se incorporan únicamente cuando se verifican y publican en data/guide.json.",
+  "completion_policy": "El porcentaje mide solo tareas verificadas y publicadas en la guía. No representa el porcentaje real de GTA VI ni permite declarar el 100 % mientras catalog_complete sea false.",
   "local_storage": {
     "key": "dossier34-progress-v1",
     "browser_only": true,
