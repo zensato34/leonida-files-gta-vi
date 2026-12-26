@@ -157,3 +157,8 @@ El Centro de control conserva un único perfil local y un asistente integrado. E
 El archivo de parches comienza vacío y solo admite versiones oficiales de Rockstar, PlayStation o Xbox con fecha, plataformas, resumen y URL HTTPS del dominio correspondiente. Los precios 79,99 € (Standard) y 99,99 € (Ultimate) son una observación de PS Store España del 18/11/2026, no precios en tiempo real ni importes aplicables a todas las regiones. Para otras regiones no se extrapolan cifras.
 
 El laboratorio recuerda que 30 FPS es un objetivo declarado por Rockstar, que PSSR y sombras con trazado de rayos se anuncian para PS5 Pro y que 212 GB es el espacio libre indicado por PlayStation España para preparar la precarga, no el tamaño exacto descargado. Las pruebas independientes quedan pendientes hasta disponer de mediciones con metodología.
+
+
+### Sistema visual estacional
+
+La interfaz aplica automáticamente una paleta de temporada según la fecha local del navegador. La edición navideña se activa del 1 de diciembre al 6 de enero e incorpora una capa de nieve ligera en canvas, sin bloquear clics; se desactiva cuando el sistema solicita movimiento reducido y pausa cuando la pestaña queda oculta. Año Nuevo, primavera, verano y otoño tienen paletas diferenciadas. El sistema no necesita servicios externos ni guarda datos personales.
