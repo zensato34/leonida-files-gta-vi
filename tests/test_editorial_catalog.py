@@ -75,10 +75,10 @@ class EditorialCatalogTests(unittest.TestCase):
         self.assertEqual(10, sum(x["collection"] == "the_album" for x in self.songs))
         self.assertEqual(2, sum(x["collection"] == "original_score" for x in self.songs))
         self.assertTrue(all(x["status"] == "official_release" for x in self.songs))
-        self.assertEqual(7, len(self.vehicles))
+        self.assertEqual(8, len(self.vehicles))
         self.assertEqual(2, sum(x["category"] == "car" for x in self.vehicles))
         self.assertEqual(1, sum(x["category"] == "motorcycle" for x in self.vehicles))
-        self.assertEqual(2, sum(x["category"] == "watercraft" for x in self.vehicles))
+        self.assertEqual(3, sum(x["category"] == "watercraft" for x in self.vehicles))
         self.assertEqual(1, sum(x["category"] == "offroad_buggy" for x in self.vehicles))
         self.assertEqual(1, sum(x["category"] == "customized_vehicle" for x in self.vehicles))
 
@@ -107,9 +107,14 @@ class EditorialCatalogTests(unittest.TestCase):
             "veh-grotti-cheetah-95", "veh-dinka-enduro", "veh-crest-kayak",
             "veh-ganado-retro-build", "veh-shitzu-squalo",
             "veh-vapid-dominator-buggy-67", "veh-vapid-stanier-55",
+            "veh-grassrivers-airboat",
         }, ids)
         for vehicle in self.vehicles:
-            self.assertTrue(vehicle["image_url"].startswith("https://www.rockstargames.com/VI/_next/static/media/"))
+            if vehicle["evidence_status"] == "official_text_reference":
+                self.assertNotIn("image_url", vehicle)
+                self.assertIsNone(vehicle["manufacturer"])
+            else:
+                self.assertTrue(vehicle["image_url"].startswith("https://www.rockstargames.com/VI/_next/static/media/"))
             self.assertTrue(vehicle["source_ids"])
             self.assertTrue(vehicle["edition_context"])
             self.assertTrue(vehicle["official_gallery_label"])
