@@ -29,6 +29,10 @@ El Centro de control permite guardar localmente la consola, la región de la tie
 
 La renovación visual usa una paleta nocturna azul, turquesa y coral, jerarquía tipográfica con fuentes del sistema, tarjetas con profundidad y microanimaciones. Respeta `prefers-reduced-motion` y mantiene los recursos CSS/JavaScript del sitio alojados localmente para conservar su funcionamiento PWA.
 
+## Hoja de ruta editorial
+
+La lista priorizada de trabajo, con el estado real de cada bloque y los criterios de verificación, se mantiene en [`docs/RESEARCH_ROADMAP.md`](docs/RESEARCH_ROADMAP.md). La guía de campo no cuenta una tarea como completada hasta que exista evidencia contrastada; las referencias externas se conservan separadas.
+
 ## Pruebas
 
 Ejecuta las pruebas de estructura desde la raíz del repositorio:
@@ -50,7 +54,7 @@ El contenido principal está separado de la presentación en catálogos versiona
 - `radios.json`: seis emisoras, locutores y arte oficial; los pódcasts bajo demanda se describen por separado y no se contabilizan como emisoras adicionales.
 - `songs.json`: diez sencillos publicados de The Album y dos del Original Score by Justice. No expone tracklists filtrados.
 - `sources.json`: registro común de procedencia y autoridad.
-- `vehicles.json`: siete fichas destacadas con nombre e imagen oficial, distinguiendo beneficios de Ultimate Edition y Vintage Vice City Pack. No es el inventario completo del juego.
+- `vehicles.json`: ocho fichas destacadas, incluidas referencias textuales oficiales sin imagen cuando Rockstar no publica una imagen identificable, distinguiendo beneficios de Ultimate Edition y Vintage Vice City Pack. No es el inventario completo del juego.
 - `news-feed.json`: feed de titulares descubiertos automáticamente y entradas editoriales añadidas por el radar. Google News RSS permanece pendiente; las revisiones manuales conservan su clasificación y estado.
 
 La presentación se separa en `assets/css/dossier34.css` y `assets/js/dossier34.js`. El motor carga los catálogos locales y reconstruye las fichas sin usar `innerHTML` con contenido editorial; el HTML conserva contenido de respaldo si un JSON no está disponible.
