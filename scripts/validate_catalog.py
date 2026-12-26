@@ -128,13 +128,16 @@ def validate_catalogs(root: Path = ROOT) -> list[str]:
     for vehicle in items["vehicles"]:
         if vehicle.get("category") not in ALLOWED_VEHICLE_CATEGORIES:
             errors.append(f"Vehículo {vehicle.get('id')}: categoría desconocida")
-        if not vehicle.get("name") or not vehicle.get("manufacturer") or not vehicle.get("edition_context"):
+        if not vehicle.get("name") or (not vehicle.get("manufacturer") and vehicle.get("evidence_status") != "official_text_reference") or not vehicle.get("edition_context"):
             errors.append(f"Vehículo {vehicle.get('id')}: ficha incompleta")
-        if not vehicle.get("image_url") or urlparse(vehicle.get("image_url", "")).netloc != ROCKSTAR_CDN:
+        if vehicle.get("evidence_status") == "official_text_reference":
+            if vehicle.get("image_url"):
+                errors.append(f"Vehículo {vehicle.get('id')}: referencia textual no debe usar imagen no verificada")
+        elif not vehicle.get("image_url") or urlparse(vehicle.get("image_url", "")).netloc != ROCKSTAR_CDN:
             errors.append(f"Vehículo {vehicle.get('id')}: imagen ausente o fuera del CDN de Rockstar")
         if not vehicle.get("source_ids") or not vehicle.get("official_gallery_label"):
             errors.append(f"Vehículo {vehicle.get('id')}: falta evidencia oficial")
-        if vehicle.get("evidence_status") not in {"official_edition_benefit", "official_media_label", "official_preorder_benefit"}:
+        if vehicle.get("evidence_status") not in {"official_edition_benefit", "official_media_label", "official_preorder_benefit", "official_text_reference"}:
             errors.append(f"Vehículo {vehicle.get('id')}: estado de evidencia desconocido")
 
     track_numbers = [(item.get("collection"), item.get("track_number")) for item in items["songs"]]
