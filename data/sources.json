@@ -466,6 +466,14 @@
       "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
       "type": "official_primary",
       "authority": "Fuente primaria del titular de plataforma; identifica la Dinka Enduro, Crest Kayak y otros beneficios de vehículos de Ultimate Edition."
+    },
+    {
+      "id": "src-059",
+      "name": "IGN · 11 MORE Things You Didn't Know You Could Do",
+      "domain": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=PSkosCgMPTA",
+      "type": "recognized_media",
+      "authority": "Canal oficial verificado de IGN; fuente externa de hallazgos de gameplay, no fuente primaria de Rockstar ni verificación propia de LEONIDA FILES."
     }
   ]
 }
