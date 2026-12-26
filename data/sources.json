@@ -458,6 +458,14 @@
       "url": "https://www.rockstargames.com/VI/music/back-country-radio",
       "type": "official_primary",
       "authority": "Fuente primaria · Rockstar Games; menciona explícitamente el airboat de Grassrivers"
+    },
+    {
+      "id": "src-058",
+      "name": "PlayStation · Detalles oficiales de vehículos de GTA VI ↗",
+      "domain": "playstation.com",
+      "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+      "type": "official_primary",
+      "authority": "Fuente primaria del titular de plataforma; identifica la Dinka Enduro, Crest Kayak y otros beneficios de vehículos de Ultimate Edition."
     }
   ]
 }
