@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:58:09.024603+00:00",
+  "generated_at": "2026-12-28T23:52:54Z",
   "notice": "Descubrimiento automático mediante Google News RSS. Es un agregador de titulares, no una fuente primaria ni una confirmación editorial; cada entrada requiere verificación. Las entradas editoriales existentes se conservan y no se sustituyen por duplicados RSS.",
   "items": [
     {
@@ -29906,12 +29906,56 @@
       "date": "2026-11-09",
       "kind": "confirmed",
       "status": "Confirmado"
+    },
+    {
+      "id": "gta-vi-launch-now-ps5-xbox-2026-11-19",
+      "title": "Grand Theft Auto VI ya está disponible en PS5 y Xbox Series X|S",
+      "description": "Rockstar confirmó el lanzamiento mundial de GTA VI el 19 de noviembre de 2026 para PlayStation 5 y Xbox Series X|S. La publicación también advierte sobre spoilers y enlaza el material oficial del juego.",
+      "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+      "source": "Rockstar Games Newswire",
+      "published_at": "2026-11-19",
+      "date": "2026-11-19",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "gta-online-holiday-monstrociti-2026-12-03",
+      "title": "GTA Online: evento festivo y Maibatsu MonstroCiti gratis hasta el 6 de enero",
+      "description": "Rockstar anunció nieve, modos festivos, regalos y una Maibatsu MonstroCiti todoterreno gratuita reclamable del 17 de diciembre al 6 de enero de 2027. Las mejoras HSW compatibles tienen un 40% de descuento durante el mismo periodo.",
+      "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "source": "Rockstar Games Newswire",
+      "published_at": "2026-12-03",
+      "date": "2026-12-03",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "red-dead-online-holiday-call-to-arms-2026-12-01",
+      "title": "Red Dead Online: A las armas festivo y variante invernal del Evans gratis",
+      "description": "Rockstar confirmó bonificaciones triples durante diciembre en A las armas festivo y en las recompensas de cazarrecompensas. La variante invernal del Evans de repetición se puede obtener jugando entre el 8 de diciembre de 2026 y el 4 de enero de 2027.",
+      "url": "https://www.rockstargames.com/es/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
+      "source": "Rockstar Games Newswire (español)",
+      "published_at": "2026-12-01",
+      "date": "2026-12-01",
+      "kind": "confirmed",
+      "status": "Confirmado"
+    },
+    {
+      "id": "gta-plus-holiday-benefits-lrc-gt-kuruma-2026-12-10",
+      "title": "GTA+: LRC GT, Kuruma blindado y ático gratis en diciembre",
+      "description": "Rockstar anunció para miembros GTA+ el Benefactor LRC GT y, del 10 de diciembre al 13 de enero de 2027, la posibilidad de reclamar gratis el Karin Kuruma blindado y el ático Eclipse Towers Suite 3. NBA 2K27 también figura temporalmente en la biblioteca de GTA+.",
+      "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online",
+      "source": "Rockstar Games Newswire",
+      "published_at": "2026-12-10",
+      "date": "2026-12-10",
+      "kind": "confirmed",
+      "status": "Confirmado"
     }
   ],
   "diagnostics": {
     "queries": 12,
     "failed_queries": 0,
     "new_discoveries_considered": 60,
-    "total_preserved_items": 2144
+    "total_preserved_items": 2148
   }
 }
