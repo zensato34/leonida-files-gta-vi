@@ -3,6 +3,17 @@
   "notice": "Descubrimiento automático mediante Google News RSS. Es un agregador de titulares, no una fuente primaria ni una confirmación editorial; cada entrada requiere verificación. Las entradas editoriales existentes se conservan y no se sustituyen por duplicados RSS.",
   "items": [
     {
+      "id": "reported-2026-12-29-guardian-gta-vi-wildlife-birdwatching",
+      "title": "The Guardian destaca la observación de fauna y aves en GTA VI",
+      "description": "Una crónica tras unas 70 horas de juego describe cómo la fauna, la observación de aves, el kayak y otras actividades tranquilas se han convertido en parte central de la experiencia de algunos jugadores. Reporte periodístico, no catálogo oficial completo.",
+      "url": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T13:00:00Z",
+      "date": "2026-12-29",
+      "kind": "reported",
+      "status": "Reportado"
+    },
+    {
       "id": "gta-6-actor-sues-rockstar-games-after-claiming-he-recognized-his-own-fac-3539e5570f17",
       "title": "‘GTA 6’ Actor Sues Rockstar Games After Claiming He Recognized His Own Face on a Character Played by Someone Else - Yahoo",
       "description": "‘GTA 6’ Actor Sues Rockstar Games After Claiming He Recognized His Own Face on a Character Played by Someone Else &nbsp;&nbsp; Yahoo",
